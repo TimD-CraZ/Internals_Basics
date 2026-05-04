@@ -1,0 +1,22 @@
+{
+  "experiment_name": "agriyield-yield-tons",
+  "models": [
+    {
+      "name": "LinearRegression",
+      "mae": 1.6409,
+      "rmse": 1.9866,
+      "r2": 0.3211,
+      "mape": 12.4706
+    },
+    {
+      "name": "Ridge",
+      "mae": 1.7233,
+      "rmse": 2.0647,
+      "r2": 0.2667,
+      "mape": 13.1028
+    }
+  ],
+  "best_model": "LinearRegression",
+  "best_metric_name": "mae",
+  "best_metric_value": 1.6409
+}

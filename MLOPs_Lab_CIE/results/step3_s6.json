@@ -1,0 +1,7 @@
+{
+  "registered_model_name": "agriyield-yield-tons-predictor",
+  "version": 1,
+  "run_id": "04f12181e67c4cb6bc4322d6912b18b2",
+  "source_metric": "mae",
+  "source_metric_value": 3.5149
+}

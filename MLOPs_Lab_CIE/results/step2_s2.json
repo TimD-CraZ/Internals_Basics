@@ -1,0 +1,13 @@
+{
+  "search_type": "grid",
+  "n_folds": 3,
+  "total_trials": 27,
+  "best_params": {
+    "n_estimators": 50,
+    "max_depth": 5,
+    "min_samples_split": 3
+  },
+  "best_mae": 3.5149,
+  "best_cv_mae": 4.5315,
+  "parent_run_name": "tuning-agriyield"
+}

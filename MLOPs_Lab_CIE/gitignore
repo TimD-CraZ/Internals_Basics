@@ -1,0 +1,19 @@
+# MLflow tracking store (generated locally, not committed)
+mlruns/
+mlartifacts/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Saved model binaries (optional — commit if you want)
+models/*.pkl
+models/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
