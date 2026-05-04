@@ -19,6 +19,7 @@ from mlflow.tracking import MlflowClient
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import mean_absolute_error
+import joblib
 
 # ── 1. Load best params from Task 2 ──────────────────────────────────────────
 with open("results/step2_s2.json") as f:
@@ -48,6 +49,8 @@ with mlflow.start_run(run_name="register-best-model") as run:
 
     model = RandomForestRegressor(**best_params)
     model.fit(X_train, y_train)
+
+    joblib.dump(model, "models/best_model.pkl")
 
     y_pred = model.predict(X_test)
     mae    = float(mean_absolute_error(y_test, y_pred))
